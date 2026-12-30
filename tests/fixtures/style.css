@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #172923; background: #f5f2e8; }
+.page { max-width: 48rem; margin: auto; padding: 1.5rem; }
+ul { padding: 0; list-style: none; }
+li { display: flex; flex-wrap: wrap; justify-content: space-between;
+     gap: .75rem; padding: 1rem; border-bottom: 1px solid #bac5bb; }
+li span { overflow-wrap: anywhere; min-width: 0; }
+li b { color: #315b45; }

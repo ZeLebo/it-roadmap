@@ -1,0 +1,98 @@
+/* One familiar reading font for all looks; monospace remains for code. */
+:root, :root[data-look] {
+  --head: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --ui: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --serif: var(--head);
+  --sans: var(--ui);
+}
+:root[data-look=modern][data-theme=light] {
+  --bg: #f3f0e2; --page: #fffdf6; --card: #fffdf6; --ink: #26352e;
+  --soft: #506057; --faint: #627068; --line: #d7d8c8; --mist: #f1efe3;
+  --accent: #426d57; --accent-ink: #fff; --accent-soft: #e4ecdf; --rubric: #9c412f;
+  --shadow: 0 1px 2px #26352e0a; --r: 5px;
+}
+.titlepage .orn, .titlepage .tp-sub { display: none; }
+.titlepage { text-align: left; padding-top: 12px; }
+.titlepage h1 { font-weight: 650; letter-spacing: -.025em; }
+pre, code, kbd, samp { font-family: var(--mono); }
+.roadmap-return { display: block; text-align: center; padding: 8px; color: var(--ink); background: var(--page); border-bottom: 1px solid var(--line); font: 600 14px system-ui, sans-serif; text-decoration: none; }
+.roadmap-return:hover { color: var(--accent); text-decoration: underline; }
+.opener { margin-bottom: 16px; }
+.opener h1 { font-size: clamp(1.7rem, 3.2vw, 2.45rem); font-weight: 650; line-height: 1.17; }
+.opener .chap-no, .opener .crumb { display: none; }
+.opener .lead { font-size: 1rem; }
+.objectives { padding: 10px 14px; margin: 12px 0; }
+.objectives summary { cursor: pointer; margin: 0; letter-spacing: 0; text-transform: none; font-size: .9rem; }
+.objectives[open] ul { margin-top: 8px; }
+
+.terminal-lab { margin: 24px 0; border: 1px solid var(--line,#c9cbbf); padding: 18px; border-radius: 6px; background: var(--page,#fffdf6); }
+.terminal-lab h3 { margin-top: 0; }
+.terminal-task { font-weight: 650; margin: 12px 0; }
+.terminal-output { min-height: 7rem; max-height: 15rem; overflow: auto; white-space: pre-wrap; background: #172923; color: #e8f4e9; padding: 12px; border-radius: 4px; font: 14px/1.5 ui-monospace, monospace; }
+.terminal-form { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.terminal-prompt { font: 13px ui-monospace,monospace; }
+.terminal-form input { flex:1 1 12rem; min-width:0; border:1px solid #87958a; border-radius:4px; padding:9px; font:15px ui-monospace,monospace; color:inherit; background:transparent; }
+.terminal-lab button { cursor:pointer; padding:8px 12px; border:1px solid #87958a; border-radius:4px; background:transparent; color:inherit; font:inherit; }
+.terminal-lab button[type=submit] { background:#315b45; color:white; }
+.terminal-actions { display:flex; gap:8px; margin-top:10px; }
+.terminal-feedback { min-height:1.5em; font-weight:600; }
+
+.lesson-nav .lesson-next { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+.lesson-nav .lesson-next small { color:inherit; }
+.lesson-nav .lesson-next:hover { filter:brightness(.93); }
+.lesson-nav .lesson-next:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+
+.python-lab { margin:24px 0; padding:18px; border:1px solid var(--line); border-radius:6px; background:var(--page); }
+.python-lab-heading { display:flex; justify-content:space-between; align-items:start; gap:12px; }
+.python-lab-heading h3 { margin:0; }
+.python-lab-heading span,.python-status { font-size:.85rem; color:var(--soft); }
+.python-runtime { white-space:nowrap; }
+.python-lab label { display:block; font-size:.9rem; font-weight:600; margin:9px 0 5px; }
+.python-example-row,.python-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0; }
+.python-example-row label { margin:0; }
+.python-example-row select { flex:1; min-width:140px; min-height:36px; }
+.python-lab button,.python-lab select { cursor:pointer; padding:8px 11px; border:1px solid var(--line); border-radius:4px; background:var(--card); color:var(--ink); font:inherit; }
+.python-lab button:disabled { opacity:.5; cursor:default; }
+.python-lab .python-run { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:650; }
+.python-lab textarea { display:block; width:100%; min-width:0; resize:vertical; border:1px solid var(--line); border-radius:4px; padding:10px; background:var(--card); color:var(--ink); font:14px/1.5 ui-monospace,monospace; tab-size:4; }
+.python-output { min-height:5rem; max-height:16rem; overflow:auto; padding:12px; margin:12px 0 0; white-space:pre-wrap; overflow-wrap:anywhere; background:#172923; color:#e8f4e9; border-radius:4px; font:14px/1.5 ui-monospace,monospace; }
+
+.python-editor-label { font-size:.9rem; font-weight:600; margin:9px 0 5px; }
+.python-editor { --py-keyword:#923f82; --py-string:#28734f; --py-number:#a74b22; --py-comment:#68776a; --py-function:#255f9d; --py-type:#8a5b0d; --py-operator:#58665d; min-width:0; border:1px solid var(--line); border-radius:4px; background:var(--card); overflow:hidden; }
+:root[data-theme=dark] .python-editor { --py-keyword:#e6a8e8; --py-string:#9fdb9a; --py-number:#f3b07b; --py-comment:#a9b5b3; --py-function:#9dc8ff; --py-type:#f0d082; --py-operator:#ced3d5; }
+.python-editor:focus-within { outline:2px solid var(--accent); outline-offset:1px; }
+.python-editor .cm-editor { color:var(--ink); background:var(--card); min-height:9rem; max-height:31rem; font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace; }
+.python-editor .cm-editor.cm-focused { outline:none; }
+.python-editor .cm-scroller { overflow:auto; font:inherit; }
+.python-editor .cm-content { padding:9px 0; min-height:9rem; caret-color:var(--ink); }
+.python-editor .cm-line { padding:0 10px; }
+.python-editor .cm-gutters { color:var(--faint); background:var(--mist); border-right:1px solid var(--line); }
+.python-editor .cm-activeLine { background:color-mix(in srgb,var(--accent) 7%,transparent); }
+.python-editor .cm-activeLineGutter { background:color-mix(in srgb,var(--accent) 10%,var(--mist)); }
+.python-editor .cm-cursor { border-left-color:var(--ink); }
+.python-editor .py-keyword { color:var(--py-keyword); font-weight:600; }
+.python-editor .py-string { color:var(--py-string); }
+.python-editor .py-number { color:var(--py-number); }
+.python-editor .py-comment { color:var(--py-comment); font-style:italic; }
+.python-editor .py-function { color:var(--py-function); }
+.python-editor .py-type { color:var(--py-type); }
+.python-editor .py-operator { color:var(--py-operator); }
+
+:root[data-look=modern][data-theme=light] { color-scheme:light; }
+#nav .course-lessons a { padding-block:8px; align-items:center; gap:9px; }
+#nav .course-lessons .n { min-width:27px; font-size:.8rem; color:var(--rubric); font-weight:500; }
+#nav .course-lessons a[aria-current=page] .n { font-weight:700; }
+#nav .course-lessons .ck { font-size:.8rem; color:var(--accent); }
+
+.further-reading { margin:32px 0 24px; padding:18px 20px; border:1px solid var(--line); border-radius:6px; background:var(--mist); }
+.further-reading h2 { margin:0 0 8px; padding:0; border:0; scroll-margin-top:100px; }
+.further-reading .reading-intro { margin:0 0 12px; font-size:.94rem; color:var(--soft); }
+.reading-list { margin:0; padding:0; list-style:none; }
+.reading-list li { padding:13px 0; border-top:1px solid var(--line); }
+.reading-list li:last-child { padding-bottom:0; }
+.reading-list a { display:inline-flex; gap:5px; align-items:baseline; color:var(--accent); text-decoration:underline; text-underline-offset:3px; font-weight:650; }
+.reading-list a:hover { color:var(--rubric); }
+.reading-list .reading-arrow { font-size:.85em; }
+.reading-list .reading-meta { display:block; font-size:.76rem; color:var(--faint); margin-top:3px; }
+.reading-list p { margin:5px 0 0; font-size:.93rem; line-height:1.55; }
